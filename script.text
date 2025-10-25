@@ -1,0 +1,9 @@
+document.getElementById('yesBtn').addEventListener('click', function() {
+    document.getElementById('response').innerText = "Yay! I love you! 💍";
+});
+
+document.getElementById('noBtn').addEventListener('click', function() {
+    document.getElementById('response').innerText = "Are you sure? 😢 (Just kidding, but really?)";
+    // Fun: Make "No" button move away on hover
+    this.style.position = 'relative';
+    this.style.left = Math.random() * 200 + 'px';});
